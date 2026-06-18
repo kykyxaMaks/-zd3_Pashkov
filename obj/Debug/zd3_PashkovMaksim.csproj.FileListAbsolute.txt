@@ -1,0 +1,14 @@
+C:\PashkovPR22\zd3_PashkovMaksim\bin\Debug\zd3_PashkovMaksim.exe.config
+C:\PashkovPR22\zd3_PashkovMaksim\bin\Debug\zd3_PashkovMaksim.exe
+C:\PashkovPR22\zd3_PashkovMaksim\bin\Debug\zd3_PashkovMaksim.pdb
+C:\PashkovPR22\zd3_PashkovMaksim\obj\Debug\MainWindow.g.cs
+C:\PashkovPR22\zd3_PashkovMaksim\obj\Debug\App.g.cs
+C:\PashkovPR22\zd3_PashkovMaksim\obj\Debug\zd3_PashkovMaksim_MarkupCompile.cache
+C:\PashkovPR22\zd3_PashkovMaksim\obj\Debug\zd3_PashkovMaksim_MarkupCompile.lref
+C:\PashkovPR22\zd3_PashkovMaksim\obj\Debug\MainWindow.baml
+C:\PashkovPR22\zd3_PashkovMaksim\obj\Debug\zd3_PashkovMaksim.g.resources
+C:\PashkovPR22\zd3_PashkovMaksim\obj\Debug\zd3_PashkovMaksim.Properties.Resources.resources
+C:\PashkovPR22\zd3_PashkovMaksim\obj\Debug\zd3_PashkovMaksim.csproj.GenerateResource.cache
+C:\PashkovPR22\zd3_PashkovMaksim\obj\Debug\zd3_PashkovMaksim.csproj.CoreCompileInputs.cache
+C:\PashkovPR22\zd3_PashkovMaksim\obj\Debug\zd3_PashkovMaksim.exe
+C:\PashkovPR22\zd3_PashkovMaksim\obj\Debug\zd3_PashkovMaksim.pdb

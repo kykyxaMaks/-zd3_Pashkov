@@ -1,0 +1,74 @@
+﻿<Window x:Class="zd3_PashkovMaksim.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:zd3_PashkovMaksim"
+        mc:Ignorable="d"
+        Title="Управление дорожными работами" Height="500" Width="850" WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="320"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="0" Margin="0,0,10,0">
+            <TextBlock Text="Добавление объекта" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+
+            <RadioButton x:Name="RbBase" Content="Базовый класс" IsChecked="True" Checked="Type_Checked" Margin="0,0,0,5"/>
+            <RadioButton x:Name="RbAdvanced" Content="Класс-потомок" Checked="Type_Checked" Margin="0,0,0,15"/>
+
+            <TextBlock Text="Ширина (м):"/>
+            <TextBox x:Name="TxtWidth"  Margin="0,0,0,8"/>
+
+            <TextBlock Text="Длина (м):"/>
+            <TextBox x:Name="TxtLength" Margin="0,0,0,8"/>
+
+            <TextBlock Text="Масса на 1 кв.м (кг):"/>
+            <TextBox x:Name="TxtMass" Margin="0,0,0,12"/>
+
+            <Border x:Name="BorderAdvancedFields" BorderBrush="LightGray" BorderThickness="1" Padding="8" Background="#F9F9F9" IsEnabled="False">
+                <StackPanel>
+                    <TextBlock Text="Коэффициент P (3-10):" FontWeight="SemiBold"/>
+                    <TextBox x:Name="TxtP" Margin="0,0,0,8"/>
+                </StackPanel>
+            </Border>
+
+            <Button Content="Добавить" Click="BtnAddObj_Click" Margin="0,15,0,5" Height="28" Background="#E1F5FE"/>
+            <Button Content="Добавить базовый" Click="BtnAddParams_Click" Height="28" Background="#E1F5FE"/>
+        </StackPanel>
+
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="130"/>
+            </Grid.RowDefinitions>
+
+            <ListBox x:Name="MainListBox" Grid.Row="0" Margin="0,0,0,10"/>
+
+            <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,0,0,10">
+                <Button Content="Удалить выбранный" Click="BtnRemoveSelected_Click" Width="220" Height="28" Margin="0,0,10,0"/>
+                <Button Content="Удалить последний по индексу" Click="BtnRemoveByIndex_Click" Width="260" Height="28"/>
+            </StackPanel>
+
+            <GroupBox Header="Фильтры и статистика" Grid.Row="2" Padding="5">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel Grid.Column="0" Width="180" VerticalAlignment="Center">
+                        <Button Content="Показать Q > 50" Click="LinqFilter_Click" Margin="0,0,0,5"/>
+                        <Button Content="Сортировать по длине" Click="LinqSort_Click" Margin="0,0,0,5"/>
+                        <Button Content="Показать все" Click="LinqReset_Click"/>
+                    </StackPanel>
+
+                    <TextBlock x:Name="TxtStats" Grid.Column="1" Margin="15,0,0,0" VerticalAlignment="Center" 
+                               Text="Среднее качество: 0,00&#x0a;Всего элементов: 0" FontSize="13" Foreground="#333333"/>
+                </Grid>
+            </GroupBox>
+        </Grid>
+    </Grid>
+</Window>
